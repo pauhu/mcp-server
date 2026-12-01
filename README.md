@@ -29,9 +29,7 @@ For developers connecting AI assistants to external knowledge sources. It provid
 - `ask`: Questions and sourced answers.
 - `fetch`: Retrieve source material.
 - `fresh_search`: Search for current information.
-- `pauhu_code`: Programming questions.
 - `pauhu_search`: Knowledge engine search.
-- `pauhu_translate`: Translation.
 - `price_quote`: Price enquiries.
 - `speak`: Speech generation.
 - `transcribe`: Speech transcription.
